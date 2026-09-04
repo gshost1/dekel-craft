@@ -1,0 +1,8 @@
+.env
+.env.local
+.env.*.local
+js/config.js
+.vercel
+node_modules
+.DS_Store
+HANDOFF.md

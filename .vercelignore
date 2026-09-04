@@ -1,0 +1,6 @@
+.env
+.env.local
+HANDOFF.md
+.git
+.DS_Store
+node_modules

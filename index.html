@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dekel Craft — Handmade leather goods</title>
+  <meta name="description" content="Family-owned leather studio in San Francisco. Cardholders, sleeves, wallets, and custom pieces, saddle-stitched by hand in Italian leather.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">San Francisco · Family owned</div>
+      <h1>Leather that earns its patina.</h1>
+      <p>Dekel Craft makes small-batch leather goods by hand: cardholders, sunglasses sleeves, wallets, and charms. Italian veg-tan. Saddle stitch. Built to be used, not displayed.</p>
+      <div class="hero-cta">
+        <a class="solid" href="shop.html">Shop the bench</a>
+        <a class="ghost" href="custom.html">Commission a piece</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="images/sleeve-cognac.jpg" alt="Buttero sunglasses sleeve in cognac leather">
+      <figcaption>Buttero sleeve · Conceria Walpier</figcaption>
+    </figure>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <div class="kicker">From the Instagram</div>
+        <h2>On the bench now</h2>
+      </div>
+      <a class="ghost" href="shop.html">All pieces</a>
+    </div>
+    <div class="grid" id="featured"></div>
+  </section>
+
+  <section class="split">
+    <img src="images/workshop-stitch.jpg" alt="Saddle stitching a cardholder at the bench">
+    <div class="split-copy">
+      <div class="kicker">How it’s made</div>
+      <h2>Two needles. One thread. No shortcuts.</h2>
+      <p class="fine">Every piece is cut and saddle-stitched in San Francisco. We work Italian vegetable-tanned leather — Buttero from Conceria Walpier when the hide calls for it — and we take custom orders the same way the Instagram does: one conversation, then we make it.</p>
+      <a class="solid" href="about.html">The bench</a>
+    </div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/products.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+  <script>DEKEL_APP.boot("home")</script>
+</body>
+</html>

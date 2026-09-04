@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom — Dekel Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <section class="form-page">
+    <div class="kicker">Made for you</div>
+    <h2 style="font-size:56px;margin:8px 0 12px">Commission a piece</h2>
+    <p class="fine">Colour pair, initials, a charm in a specific hide — tell us what you want. We’ll copy the request and open a DM so Dekel can quote it.</p>
+    <form id="custom-form">
+      <label>Your name <input name="name" required autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>What to make
+        <select name="piece">
+          <option>Cardholder</option>
+          <option>Sunglasses sleeve</option>
+          <option>Bifold wallet</option>
+          <option>Purse charm</option>
+          <option>Dopp kit</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Leather / colour <input name="color" placeholder="Cognac, wine thread, two-tone…"></label>
+      <label class="hp" aria-hidden="true">Company <input name="company" tabindex="-1" autocomplete="off"></label>
+      <label>Notes <textarea name="notes" placeholder="Size, gift wrap, deadline…"></textarea></label>
+      <button class="solid" type="submit">Copy request & open Instagram</button>
+    </form>
+  </section>
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/products.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+  <script>DEKEL_APP.boot("custom")</script>
+</body>
+</html>

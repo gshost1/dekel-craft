@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bag — Dekel Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <section class="cart-page">
+    <div class="kicker">Your bag</div>
+    <h2 style="font-size:56px;margin:8px 0 24px">Checkout on Instagram</h2>
+    <div id="rows"></div>
+    <div id="checkout-wrap">
+      <div class="totals"><span>Total</span><strong id="total">$0</strong></div>
+      <p class="note" style="margin-top:20px">Dekel still confirms every order by DM — leather, timing, shipping, payment. Submit this form, then send the copied message to @dekeleathercraft.</p>
+      <form id="checkout">
+        <label>Name <input name="name" required autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label class="hp" aria-hidden="true">Company <input name="company" tabindex="-1" autocomplete="off"></label>
+        <label>Note for the bench <textarea name="note" placeholder="Gift? Colour tweak? Pickup in SF?"></textarea></label>
+        <button class="solid" type="submit">Place order & open DM</button>
+      </form>
+    </div>
+  </section>
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/products.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+  <script>DEKEL_APP.boot("cart")</script>
+</body>
+</html>
